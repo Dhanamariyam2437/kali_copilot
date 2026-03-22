@@ -3,12 +3,12 @@ from setuptools import setup, find_packages
 setup(
     name="kali-copilot",
     version="1.0.0",
-    description="AI Copilot for Kali Linux — Powered by Claude",
-    author="Your Name",
+    description="AI Copilot for Kali Linux — Powered by Groq AI -free and open source",
+    author="dhanamariyam",
     python_requires=">=3.8",
     py_modules=["kali_copilot"],
     install_requires=[
-        "anthropic>=0.25.0",
+        "groq>=0.4.0",
         "rich>=13.0.0",
     ],
     entry_points={
